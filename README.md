@@ -22,4 +22,4 @@ This dashboard analyzes:
 - Data Modeling
 - Data Visualization
 
-🙌 Thanks for visiting!
+## 🙌 Thanks for visiting!
